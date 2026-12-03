@@ -88,23 +88,42 @@ Roughly from friendliest to most technical:
 - Modrák *et al.* (2025) (re-explains SBC clearly; argues for checking derived quantities such as the log-likelihood, not just parameters)
 - Talts *et al.* (2020) (the original rank-based SBC paper)
 
-## Miscellaneous (for 2 December)
+## 2 December: penalized complexity priors
 
-- Bayes in regulated industries: Greenland and Oke (2026), Lee *et al.* (2026)
+- Simpson (2022) (blog post)
+- A paper I’m working on: <https://github.com/bbolker/corHMM_RTMB_paper/blob/main/outputs/manuscript.pdf>
+- supplementary: Simpson *et al.* (2017), Gelman, Simpson and Betancourt (2017)
+
+## 9 December: Bayes in regulated industries; log-Gaussian Cox processes
+
+- Greenland and Oke (2026) (supplementary: Lee *et al.* (2026))
+- Bachl *et al.* (2019) (re-read) (supplementary: Diggle *et al.* (2013))
+
+## Miscellaneous
+
 - more on priors
   - horseshoe priors: Carvalho, Polson and Scott (2009), Bhadra *et al.* (2019), Piironen and Vehtari (2017b), Piironen and Vehtari (2017a)
-  - penalized complexity priors: Gelman, Simpson and Betancourt (2017), Simpson *et al.* (2017)
   - default `rstanarm` priors: [basic](https://cran.r-universe.dev/articles/rstanarm/priors.html), [covariance matrices](https://mc-stan.org/rstanarm/articles/glmer.html)
   - flexible prior distributions for prior elicitation: revisit Crome’s method (Crome, Thomas and Moore, 1996), and look at metalog distributions (Keelin, 2016; Nestler and Keelin, 2022) (R packages: [`rmetalog`](https://CRAN.R-project.org/package=rmetalog) on CRAN; [`qpd`](https://github.com/dmi3kno/qpd), quantile-parameterized distributions for Bayesian analysis, GitHub only); Harrell/Greenland “skeptical” priors, including Greenland’s log-F priors: <https://discourse.datamethods.org/t/what-are-credible-priors-and-what-are-skeptical-priors/580>, Greenland and Mansournia (2015)
-- A paper I’m working on: <https://github.com/bbolker/corHMM_RTMB_paper/blob/main/outputs/manuscript.pdf>
 - measures of goodness-of-fit (WAIC, LOOIC, etc.): Gelman, Hwang and Vehtari (2014), Hooten and Hobbs (2015), Vehtari (no date)
-- log-Gaussian Cox processes (standard model for spatial point processes)
+- log-Gaussian Cox processes (standard model for spatial point processes), roughly from gentlest to most technical:
+  - inlabru vignettes: Borchers and Lindgren (2026a) (the 1D example shows the latent Gaussian field, log link and Poisson likelihood without spatial machinery) and Borchers and Lindgren (2026b)
+  - Moraga (2023) (point-process chapters: from homogeneous Poisson processes to LGCPs fitted with INLA)
+  - Krainski *et al.* (2018) (point-process chapter; the mesh/SPDE approach)
+  - Simpson *et al.* (2016) (theory: why gridding the likelihood is an approximation, and how to avoid it)
+  - Møller, Syversveen and Waagepetersen (1998) (the original definition)
 - INLA (Integrated nested Laplace approximation), SPDE approaches
 - variational inference: Blei, Kucukelbir and McAuliffe (2017)
 
 ## References
 
 <div id="refs" class="references csl-bib-body">
+
+<div id="ref-bachlInlabru2019" class="csl-entry">
+
+Bachl, F.E. *et al.* (2019) ‘<span class="nocase">inlabru</span>: An R package for Bayesian spatial modelling from ecological survey data’, *Methods in Ecology and Evolution*, 10(6), pp. 760–766. doi:[10.1111/2041-210X.13168](https://doi.org/10.1111/2041-210X.13168).
+
+</div>
 
 <div id="ref-bannerUse2020" class="csl-entry">
 
@@ -136,6 +155,18 @@ Blei, D.M., Kucukelbir, A. and McAuliffe, J.D. (2017) ‘Variational Inference: 
 
 </div>
 
+<div id="ref-borchersLGCPs1D2026" class="csl-entry">
+
+Borchers, D. and Lindgren, F. (2026a) ‘LGCPs: An example in one dimension’. inlabru package vignette. Available at: <https://inlabru-org.github.io/inlabru/articles/1d_lgcp.html> (Accessed: 3 December 2026).
+
+</div>
+
+<div id="ref-borchersLGCPs2D2026" class="csl-entry">
+
+Borchers, D. and Lindgren, F. (2026b) ‘LGCPs: An example in two dimensions’. inlabru package vignette. Available at: <https://inlabru-org.github.io/inlabru/articles/2d_lgcp.html> (Accessed: 3 December 2026).
+
+</div>
+
 <div id="ref-carpenterComputational2017" class="csl-entry">
 
 Carpenter, B. (2017) ‘Computational and statistical issues with uniform interval priors’, *Statistical Modeling, Causal Inference, and Social Science*. Available at: <http://andrewgelman.com/2017/11/28/computational-statistical-issues-uniform-interval-priors/> (Accessed: 15 May 2018).
@@ -163,6 +194,12 @@ Cook, S.R., Gelman, A. and Rubin, D.B. (2006) ‘Validation of software for Baye
 <div id="ref-cromeNovel1996" class="csl-entry">
 
 Crome, F.H.J., Thomas, M.R. and Moore, L.A. (1996) ‘A Novel Bayesian Approach to Assessing Impacts of Rain Forest Logging’, *Ecological Applications*, 6, pp. 1104–1123.
+
+</div>
+
+<div id="ref-diggleSpatial2013" class="csl-entry">
+
+Diggle, P.J. *et al.* (2013) ‘Spatial and spatio-temporal log-Gaussian Cox processes: Extending the geostatistical paradigm’, *Statistical Science*, 28(4), pp. 542–563. doi:[10.1214/13-STS441](https://doi.org/10.1214/13-STS441).
 
 </div>
 
@@ -238,6 +275,12 @@ Keelin, T.W. (2016) ‘The metalog distributions’, *Decision Analysis*, 13(4),
 
 </div>
 
+<div id="ref-krainskiAdvanced2018" class="csl-entry">
+
+Krainski, E. *et al.* (2018) *Advanced spatial modeling with stochastic partial differential equations using R and INLA*. Chapman; Hall/CRC. doi:[10.1201/9780429031892](https://doi.org/10.1201/9780429031892).
+
+</div>
+
 <div id="ref-kristensenCovariance2026" class="csl-entry">
 
 Kristensen, K., McGillycuddy, M. and Williams, C. (2026) ‘Covariance structures with <span class="nocase">glmmTMB</span>’. <https://cran.r-project.org/web/packages/glmmTMB/vignettes/covstruct.html>.
@@ -283,6 +326,18 @@ Modrák, M. *et al.* (2025) ‘Simulation-based calibration checking for Bayesia
 <div id="ref-modrakSBC2026" class="csl-entry">
 
 Modrák, M. *et al.* (2026) ‘SBC: Simulation based calibration for Bayesian models’. <https://hyunjimoon.github.io/SBC/>.
+
+</div>
+
+<div id="ref-mollerLog1998" class="csl-entry">
+
+Møller, J., Syversveen, A.R. and Waagepetersen, R.P. (1998) ‘Log Gaussian Cox processes’, *Scandinavian Journal of Statistics*, 25(3), pp. 451–482. doi:[10.1111/1467-9469.00115](https://doi.org/10.1111/1467-9469.00115).
+
+</div>
+
+<div id="ref-moragaSpatial2023" class="csl-entry">
+
+Moraga, P. (2023) *Spatial statistics for data science: Theory and practice with R*. Chapman; Hall/CRC. doi:[10.1201/9781032641522](https://doi.org/10.1201/9781032641522).
 
 </div>
 
@@ -352,9 +407,21 @@ Schad, D.J., Betancourt, M. and Vasishth, S. (2021) ‘Toward a principled Bayes
 
 </div>
 
+<div id="ref-simpsonGoing2016" class="csl-entry">
+
+Simpson, D. *et al.* (2016) ‘Going off grid: Computationally efficient inference for log-Gaussian Cox processes’, *Biometrika*, 103(1), pp. 49–70. doi:[10.1093/biomet/asv064](https://doi.org/10.1093/biomet/asv064).
+
+</div>
+
 <div id="ref-simpsonPenalisingModelComponent2017b" class="csl-entry">
 
 Simpson, D. *et al.* (2017) ‘Penalising Model Component Complexity: A Principled, Practical Approach to Constructing Priors’, *Statistical Science*, 32(1), pp. 1–28. doi:[10.1214/16-STS576](https://doi.org/10.1214/16-STS576).
+
+</div>
+
+<div id="ref-simpsonPriors2022" class="csl-entry">
+
+Simpson, D. (2022) ‘Priors part 4: Specifying priors that appropriately penalise complexity’. Un garçon pas comme les autres (Bayes) (blog). Available at: <https://dansblog.netlify.app/posts/2022-08-29-priors4/priors4> (Accessed: 1 December 2026).
 
 </div>
 
@@ -410,4 +477,4 @@ Vehtari, A. (no date) ‘Cross-validation FAQ’. Available at: <https://avehtar
 
 ------------------------------------------------------------------------
 
-Last updated: 2026-12-03 14:42:57.724174
+Last updated: 2026-12-03 15:51:21.470967

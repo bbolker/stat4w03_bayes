@@ -103,17 +103,30 @@ Roughly from friendliest to most technical:
 * @modrakSimulationBased2025 (re-explains SBC clearly; argues for checking derived quantities such as the log-likelihood, not just parameters)
 * @taltsValidating2020 (the original rank-based SBC paper)
 
-## Miscellaneous (for 2 December)
+## 2 December: penalized complexity priors
 
-* Bayes in regulated industries: @greenlandDangers2026a, @leeEmbracingBayesianMethods2026
+* @simpsonPriors2022 (blog post)
+* A paper I'm working on: https://github.com/bbolker/corHMM_RTMB_paper/blob/main/outputs/manuscript.pdf
+* supplementary: @simpsonPenalisingModelComponent2017b, @gelmanPriorCanOften2017a
+
+## 9 December: Bayes in regulated industries; log-Gaussian Cox processes
+
+* @greenlandDangers2026a (supplementary: @leeEmbracingBayesianMethods2026)
+* @bachlInlabru2019 (re-read) (supplementary: @diggleSpatial2013)
+
+## Miscellaneous
+
 * more on priors
     * horseshoe priors: @carvalhoHandlingSparsityHorseshoe2009, @bhadraLassoMeetsHorseshoe2019a, @piironenSparsityInformationRegularization2017, @piironenHyperpriorChoiceGlobal2017
-    * penalized complexity priors: @gelmanPriorCanOften2017a, @simpsonPenalisingModelComponent2017b
 	* default `rstanarm` priors: [basic](https://cran.r-universe.dev/articles/rstanarm/priors.html), [covariance matrices](https://mc-stan.org/rstanarm/articles/glmer.html)
     * flexible prior distributions for prior elicitation: revisit Crome's method [@cromeNovel1996], and look at metalog distributions [@nestlerIntroducing2022; @keelinMetalog2016] (R packages: [`rmetalog`](https://CRAN.R-project.org/package=rmetalog) on CRAN; [`qpd`](https://github.com/dmi3kno/qpd), quantile-parameterized distributions for Bayesian analysis, GitHub only); Harrell/Greenland "skeptical" priors, including Greenland's log-F priors: https://discourse.datamethods.org/t/what-are-credible-priors-and-what-are-skeptical-priors/580, @greenlandPenalization2015
-* A paper I'm working on: https://github.com/bbolker/corHMM_RTMB_paper/blob/main/outputs/manuscript.pdf
 * measures of goodness-of-fit (WAIC, LOOIC, etc.): @gelmanUnderstandingPredictiveInformation2014, @hootenGuideBayesianModel2015, @vehtariCrossvalidationFAQ
-* log-Gaussian Cox processes (standard model for spatial point processes)
+* log-Gaussian Cox processes (standard model for spatial point processes), roughly from gentlest to most technical:
+    * inlabru vignettes: @borchersLGCPs1D2026 (the 1D example shows the latent Gaussian field, log link and Poisson likelihood without spatial machinery) and @borchersLGCPs2D2026
+    * @moragaSpatial2023 (point-process chapters: from homogeneous Poisson processes to LGCPs fitted with INLA)
+    * @krainskiAdvanced2018 (point-process chapter; the mesh/SPDE approach)
+    * @simpsonGoing2016 (theory: why gridding the likelihood is an approximation, and how to avoid it)
+    * @mollerLog1998 (the original definition)
 * INLA (Integrated nested Laplace approximation), SPDE approaches
 * variational inference: @bleiVariationalInferenceReview2017
 
