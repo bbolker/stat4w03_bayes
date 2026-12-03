@@ -277,7 +277,7 @@ Keelin, T.W. (2016) ‘The metalog distributions’, *Decision Analysis*, 13(4),
 
 <div id="ref-krainskiAdvanced2018" class="csl-entry">
 
-Krainski, E. *et al.* (2018) *Advanced spatial modeling with stochastic partial differential equations using R and INLA*. Chapman; Hall/CRC. doi:[10.1201/9780429031892](https://doi.org/10.1201/9780429031892).
+Krainski, E. *et al.* (2018) *Advanced spatial modeling with stochastic partial differential equations using R and INLA*. Chapman and Hall/CRC. doi:[10.1201/9780429031892](https://doi.org/10.1201/9780429031892).
 
 </div>
 
@@ -337,7 +337,7 @@ Møller, J., Syversveen, A.R. and Waagepetersen, R.P. (1998) ‘Log Gaussian Cox
 
 <div id="ref-moragaSpatial2023" class="csl-entry">
 
-Moraga, P. (2023) *Spatial statistics for data science: Theory and practice with R*. Chapman; Hall/CRC. doi:[10.1201/9781032641522](https://doi.org/10.1201/9781032641522).
+Moraga, P. (2023) *Spatial statistics for data science: Theory and practice with R*. Chapman and Hall/CRC. doi:[10.1201/9781032641522](https://doi.org/10.1201/9781032641522).
 
 </div>
 
@@ -477,4 +477,4 @@ Vehtari, A. (no date) ‘Cross-validation FAQ’. Available at: <https://avehtar
 
 ------------------------------------------------------------------------
 
-Last updated: 2026-12-03 15:52:22.863178
+Last updated: 2026-12-03 15:52:45.392261
