@@ -109,8 +109,8 @@ Roughly from friendliest to most technical:
 * more on priors
     * horseshoe priors: @carvalhoHandlingSparsityHorseshoe2009, @bhadraLassoMeetsHorseshoe2019a, @piironenSparsityInformationRegularization2017, @piironenHyperpriorChoiceGlobal2017
     * penalized complexity priors: @gelmanPriorCanOften2017a, @simpsonPenalisingModelComponent2017b
-    * Harrell "skeptical" priors: https://discourse.datamethods.org/t/what-are-credible-priors-and-what-are-skeptical-priors/580 
 	* default `rstanarm` priors: [basic](https://cran.r-universe.dev/articles/rstanarm/priors.html), [covariance matrices](https://mc-stan.org/rstanarm/articles/glmer.html)
+    * flexible prior distributions for prior elicitation: revisit Crome's method [@cromeNovel1996], and look at metalog distributions [@nestlerIntroducing2022; @keelinMetalog2016] (R packages: [`rmetalog`](https://CRAN.R-project.org/package=rmetalog) on CRAN; [`qpd`](https://github.com/dmi3kno/qpd), quantile-parameterized distributions for Bayesian analysis, GitHub only); Harrell/Greenland "skeptical" priors, including Greenland's log-F priors: https://discourse.datamethods.org/t/what-are-credible-priors-and-what-are-skeptical-priors/580, @greenlandPenalization2015
 * A paper I'm working on: https://github.com/bbolker/corHMM_RTMB_paper/blob/main/outputs/manuscript.pdf
 * measures of goodness-of-fit (WAIC, LOOIC, etc.): @gelmanUnderstandingPredictiveInformation2014, @hootenGuideBayesianModel2015, @vehtariCrossvalidationFAQ
 * log-Gaussian Cox processes (standard model for spatial point processes)

@@ -94,8 +94,8 @@ Roughly from friendliest to most technical:
 - more on priors
   - horseshoe priors: Carvalho, Polson and Scott (2009), Bhadra *et al.* (2019), Piironen and Vehtari (2017b), Piironen and Vehtari (2017a)
   - penalized complexity priors: Gelman, Simpson and Betancourt (2017), Simpson *et al.* (2017)
-  - Harrell “skeptical” priors: <https://discourse.datamethods.org/t/what-are-credible-priors-and-what-are-skeptical-priors/580>
   - default `rstanarm` priors: [basic](https://cran.r-universe.dev/articles/rstanarm/priors.html), [covariance matrices](https://mc-stan.org/rstanarm/articles/glmer.html)
+  - flexible prior distributions for prior elicitation: revisit Crome’s method (Crome, Thomas and Moore, 1996), and look at metalog distributions (Keelin, 2016; Nestler and Keelin, 2022) (R packages: [`rmetalog`](https://CRAN.R-project.org/package=rmetalog) on CRAN; [`qpd`](https://github.com/dmi3kno/qpd), quantile-parameterized distributions for Bayesian analysis, GitHub only); Harrell/Greenland “skeptical” priors, including Greenland’s log-F priors: <https://discourse.datamethods.org/t/what-are-credible-priors-and-what-are-skeptical-priors/580>, Greenland and Mansournia (2015)
 - A paper I’m working on: <https://github.com/bbolker/corHMM_RTMB_paper/blob/main/outputs/manuscript.pdf>
 - measures of goodness-of-fit (WAIC, LOOIC, etc.): Gelman, Hwang and Vehtari (2014), Hooten and Hobbs (2015), Vehtari (no date)
 - log-Gaussian Cox processes (standard model for spatial point processes)
@@ -196,6 +196,12 @@ Gelman, A., Simpson, D. and Betancourt, M. (2017) ‘The Prior Can Often Only Be
 
 </div>
 
+<div id="ref-greenlandPenalization2015" class="csl-entry">
+
+Greenland, S. and Mansournia, M.A. (2015) ‘Penalization, bias reduction, and default priors in logistic and related categorical and survival regressions’, *Statistics in Medicine*, 34(23), pp. 3133–3143. doi:[10.1002/sim.6537](https://doi.org/10.1002/sim.6537).
+
+</div>
+
 <div id="ref-greenlandDangers2026a" class="csl-entry">
 
 Greenland, S. and Oke, J. (2026) ‘Dangers of Bayesian analyses and how to address them’. arXiv. doi:[10.48550/arXiv.2609.14082](https://doi.org/10.48550/arXiv.2609.14082).
@@ -226,6 +232,12 @@ Kallioinen, N. *et al.* (2022) ‘Detecting and diagnosing prior and likelihood 
 
 </div>
 
+<div id="ref-keelinMetalog2016" class="csl-entry">
+
+Keelin, T.W. (2016) ‘The metalog distributions’, *Decision Analysis*, 13(4), pp. 243–277. doi:[10.1287/deca.2016.0338](https://doi.org/10.1287/deca.2016.0338).
+
+</div>
+
 <div id="ref-kristensenCovariance2026" class="csl-entry">
 
 Kristensen, K., McGillycuddy, M. and Williams, C. (2026) ‘Covariance structures with <span class="nocase">glmmTMB</span>’. <https://cran.r-project.org/web/packages/glmmTMB/vignettes/covstruct.html>.
@@ -234,7 +246,7 @@ Kristensen, K., McGillycuddy, M. and Williams, C. (2026) ‘Covariance structure
 
 <div id="ref-lambertRobust2022" class="csl-entry">
 
-Lambert, B. and Vehtari, A. (2022) ‘R${_\ast}$: A Robust MCMC Convergence Diagnostic with Uncertainty Using Decision Tree Classifiers’, *Bayesian Analysis*, 17(2), pp. 353–379. doi:[10.1214/20-BA1252](https://doi.org/10.1214/20-BA1252).
+Lambert, B. and Vehtari, A. (2022) ‘R$`{_\ast}`$: A Robust MCMC Convergence Diagnostic with Uncertainty Using Decision Tree Classifiers’, *Bayesian Analysis*, 17(2), pp. 353–379. doi:[10.1214/20-BA1252](https://doi.org/10.1214/20-BA1252).
 
 </div>
 
@@ -258,7 +270,7 @@ Lewandowski, D., Kurowicka, D. and Joe, H. (2009) ‘Generating random correlati
 
 <div id="ref-margossianNested2025" class="csl-entry">
 
-Margossian, C.C. *et al.* (2025) ‘Nested $\hat{R}$: Assessing the convergence of Markov chain Monte Carlo when running many short chains’, *Bayesian Analysis*, 20(4), pp. 1587–1614. doi:[10.1214/24-BA1453](https://doi.org/10.1214/24-BA1453).
+Margossian, C.C. *et al.* (2025) ‘Nested $`\hat{R}`$: Assessing the convergence of Markov chain Monte Carlo when running many short chains’, *Bayesian Analysis*, 20(4), pp. 1587–1614. doi:[10.1214/24-BA1453](https://doi.org/10.1214/24-BA1453).
 
 </div>
 
@@ -277,6 +289,12 @@ Modrák, M. *et al.* (2026) ‘SBC: Simulation based calibration for Bayesian mo
 <div id="ref-nealMCMC2011" class="csl-entry">
 
 Neal, R.M. (2011) ‘MCMC using Hamiltonian dynamics’, in Brooks, S. et al. (eds) *Handbook of Markov chain Monte Carlo*. Boca Raton, FL: Chapman and Hall/CRC, pp. 113–162. doi:[10.1201/b10905-6](https://doi.org/10.1201/b10905-6).
+
+</div>
+
+<div id="ref-nestlerIntroducing2022" class="csl-entry">
+
+Nestler, S. and Keelin, T. (2022) ‘Introducing the metalog distributions’, *Significance*, 19(6), pp. 31–33. doi:[10.1111/1740-9713.01705](https://doi.org/10.1111/1740-9713.01705).
 
 </div>
 
@@ -392,4 +410,4 @@ Vehtari, A. (no date) ‘Cross-validation FAQ’. Available at: <https://avehtar
 
 ------------------------------------------------------------------------
 
-Last updated: 2026-11-27 08:34:05.701437
+Last updated: 2026-12-03 11:26:18.995455
